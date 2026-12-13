@@ -19,8 +19,6 @@ public class NumberSum {
         System.out.println("The sum of numbers from 1 to " + limit + " is: " + sum);
         scanner.close();
     }
-}
-
 
 // dev 2 is adeed his code public class Main {
     public static void main(String[] args) {
@@ -33,3 +31,4 @@ public class NumberSum {
 
 
 
+//adding new feature for application //
